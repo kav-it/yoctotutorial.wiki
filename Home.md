@@ -1,8 +1,8 @@
 # Релизы Yocto
 https://wiki.yoctoproject.org/wiki/Releases
 
-Codename	Yocto Project Version	Release Date	Current Version	Support Level	Poky Version	BitBake branch
-Pyro	2.3	Apr 2017		Development		
+|Codename|Yocto|Date|Version|Support|Level|Poky|BitBake|
+|Pyro|	2.3|	Apr 2017|	|	|Development|		|
 Morty	2.2	Oct 2016		Development		
 Krogoth	2.1	Apr 2016	2.1	Stable	15.0	1.30
 Jethro	2.0	Nov 2015	2.0	Stable	14.0	1.28
