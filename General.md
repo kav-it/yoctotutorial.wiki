@@ -5,7 +5,7 @@ poky                         - root of git repository
   bitbake                    - bitbake executable files (python utils)
   build                      - build results (auto created when run `source oe-init-build-env`)
   documentation              - don`t used
-  scripts                    - Poky utils (f.e. oe-init-build-env)
+  scripts                    - Poky utils (e.g. oe-init-build-env)
   meta                       - Layer from OpenEmbedded (OE)
   meta-poky                  - (WTF) Layer from OpenEmbedded for Poky
   meta-selftest              - Layer for self test (used by scripts/oe-selftest)
@@ -16,4 +16,11 @@ poky                         - root of git repository
 
 ### Terms
 
-* Image - An artifact of the BitBake build process. Images are the binary output that run on specific hardware or QEMU.
+* **Image** - An artifact of the BitBake build process. Images are the binary output that run on specific hardware or QEMU.
+* **Layer** - A collection of recipes representing the core, a BSP, or an application stack
+* **Metadata** - The files that BitBake parses when building an image. In general, Metadata includes recipes, classes, and configuration files
+* **Recipe** - A set of instructions for building packages
+* **Classes** - Files that provide for logic encapsulation and inheritance so that commonly used patterns can be defined once and then easily used in multiple recipes. Class files are used to abstract common functionality and share it amongst multiple recipe (.bb) files
+* **Package** - In the context of the Yocto Project, this term refers to a recipe's packaged output produced by BitBake
+* **Source Directory** - This term refers to the directory structure created as a result of creating a local copy of the poky Git repository git://git.yoctoproject.org/poky or expanding a released poky tarball. **Recommended name is 'Poky'**
+* **Task** - A unit of execution for BitBake.
