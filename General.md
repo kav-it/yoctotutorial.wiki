@@ -14,5 +14,6 @@ poky                         - root of git repository
   meta-yocto-bsp             - Yocto Project reference hardware Board Support Packages
 ```
 
-### 
+### Terms
+
 * Image - An artifact of the BitBake build process. Images are the binary output that run on specific hardware or QEMU.
