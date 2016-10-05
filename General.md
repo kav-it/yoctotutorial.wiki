@@ -16,11 +16,13 @@ poky                         - root of git repository
 
 ### Terms
 
+* **BitBake** - The task executor and scheduler used by the OpenEmbedded build system to build images
 * **Image** - An artifact of the BitBake build process. Images are the binary output that run on specific hardware or QEMU.
 * **Layer** - A collection of recipes representing the core, a BSP, or an application stack
 * **Metadata** - The files that BitBake parses when building an image. In general, Metadata includes recipes, classes, and configuration files
 * **Recipe** - A set of instructions for building packages
 * **Classes** - Files that provide for logic encapsulation and inheritance so that commonly used patterns can be defined once and then easily used in multiple recipes. Class files are used to abstract common functionality and share it amongst multiple recipe (.bb) files
 * **Package** - In the context of the Yocto Project, this term refers to a recipe's packaged output produced by BitBake
-* **Source Directory** - This term refers to the directory structure created as a result of creating a local copy of the poky Git repository git://git.yoctoproject.org/poky or expanding a released poky tarball. **Recommended name is 'Poky'**
 * **Task** - A unit of execution for BitBake.
+* **Source Directory** - This term refers to the directory structure created as a result of creating a local copy of the poky Git repository git://git.yoctoproject.org/poky or expanding a released poky tarball. **Recommended name is 'Poky'**
+* **Build Directory** - This term refers to the area used by the OpenEmbedded build system for builds. The area is created when you source the setup environment script that is found in the Source Directory (i.e. oe-init-build-env or oe-init-build-env-memres). The TOPDIR variable points to the Build Directory
