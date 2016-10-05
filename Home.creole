@@ -17,6 +17,7 @@ https://wiki.yoctoproject.org/wiki/Releases
 |Edison|1.1|Oct 2011?|1.1.2|Community|6.0|1.13||
 
 # Магия . poky/oe-init-build-env
+
 + poky/oe-init-build-env                - Точка входа для инициализации переменных окружения, подготовки файлов и директорий
   + poky/scripts/oe-buildenv-internal
   + poky/scripts/oe-setup-builddir
