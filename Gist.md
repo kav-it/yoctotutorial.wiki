@@ -8,7 +8,7 @@ meta-selftest
 meta-skeleton
 meta-yocto
 meta-yocto-bsp
-'''
+```
 
 ### List distros
 
@@ -19,4 +19,4 @@ meta-poky/conf/distro/poky-bleeding.conf
 meta-poky/conf/distro/poky.conf
 meta-poky/conf/distro/poky-lsb.conf
 meta-poky/conf/distro/poky-tiny.conf
-'''
+```
