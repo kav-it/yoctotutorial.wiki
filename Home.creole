@@ -1,4 +1,4 @@
-# Релизы Yocto
+## Релизы Yocto
 https://wiki.yoctoproject.org/wiki/Releases
 
 
@@ -16,7 +16,7 @@ https://wiki.yoctoproject.org/wiki/Releases
 |Denzil|1.2|Apr 2012|1.2.2|Community|7.0|1.15||
 |Edison|1.1|Oct 2011?|1.1.2|Community|6.0|1.13||
 
-# Магия . poky/oe-init-build-env
+## Магия . poky/oe-init-build-env
 
 * **poky/oe-init-build-env** - Точка входа для инициализации переменных окружения, подготовки файлов и директорий
 ** **poky/scripts/oe-buildenv-internal**
