@@ -1,3 +1,5 @@
+### Poky folders structure
+
 ```shell
 poky                         - root of git repository
   bitbake                    - bitbake executable files (python utils)
@@ -11,3 +13,6 @@ poky                         - root of git repository
   meta-yocto                 - (WTF) This directory contains the configuration for the Poky reference distribution
   meta-yocto-bsp             - Yocto Project reference hardware Board Support Packages
 ```
+
+### 
+* Image - An artifact of the BitBake build process. Images are the binary output that run on specific hardware or QEMU.
