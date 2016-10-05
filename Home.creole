@@ -19,8 +19,10 @@ https://wiki.yoctoproject.org/wiki/Releases
 # Магия . poky/oe-init-build-env
 
 * **poky/oe-init-build-env** - Точка входа для инициализации переменных окружения, подготовки файлов и директорий
-** poky/scripts/oe-buildenv-internal
+** **poky/scripts/oe-buildenv-internal**
 *** Создание BUILDDIR
 *** Установка переменных окружения BUILDDIR, BITBAKEDIR, OEROOT
 *** Добавление в path '${OEROOT}/scripts' и '$BITBAKEDIR/bin'
-** poky/scripts/oe-setup-builddir
+** **poky/scripts/oe-setup-builddir**
+*** Создание директории $BUILDDIR/conf
+*** Создание файлов $BUILDDIR/conf/[templateconf.cfg, bblayers.conf, local.conf]
