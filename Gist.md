@@ -54,3 +54,17 @@ meta-selftest/recipes-test/images/test-empty-image.bb
 meta-selftest/recipes-test/images/wic-image-minimal.bb
 meta-skeleton/recipes-multilib/images/core-image-multilib-example.bb
 ```
+
+### List the architectures available for BSP creation 
+
+```Shell
+user@user-pc:~/work/poky$ yocto-bsp list karch
+Architectures available:
+    powerpc
+    x86_64
+    mips
+    arm
+    i386
+    qemu
+    mips64
+```
