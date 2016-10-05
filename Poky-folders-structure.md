@@ -4,7 +4,10 @@ poky                         - root of git repository
   build                      - build results (auto created when run `source oe-init-build-env`)
   documentation              - don`t used
   meta                       - Layer from OpenEmbedded (OE)
-  meta-poky                  - Layer from OpenEmbedded for Poky (WFT)
+  meta-poky                  - (WTF) Layer from OpenEmbedded for Poky
   meta-selftest              - Layer for self test (used by scripts/oe-selftest)
-  meta-skeleton              - 
+  meta-skeleton              - This directory contains template recipes for BSP and kernel development
+  meta-yocto                 - (WTF) This directory contains the configuration for the Poky reference distribution
+  meta-yocto-bsp             - Yocto Project reference hardware Board Support Packages
+  scripts                    - Poky utils
 ```
