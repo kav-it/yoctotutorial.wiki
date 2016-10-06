@@ -1,4 +1,4 @@
-### List layers
+### List layers 1
 
 ```shell
 user@user-pc:~/work/poky$ ls -d1 meta*
@@ -8,6 +8,16 @@ meta-selftest
 meta-skeleton
 meta-yocto
 meta-yocto-bsp
+```
+
+### List layers 2
+```shell
+user@user-pc:~/work/poky/build$ bitbake-layers show-layers
+layer                 path                                      priority
+==========================================================================
+meta                  /home/user/work/poky/meta                 5
+meta-poky             /home/user/work/poky/meta-poky            5
+meta-yocto-bsp        /home/user/work/poky/meta-yocto-bsp       5
 ```
 
 ### List distros
