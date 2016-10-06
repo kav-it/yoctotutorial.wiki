@@ -1,7 +1,7 @@
 ### Execute flow
 
 1 Execute "source oe-init-build-env"
-+ Set enviroments (BUILDDIR, BB_ENV_EXTRAWHITE)
+  1 Set enviroments (BUILDDIR, BB_ENV_EXTRAWHITE)
 1.2 Add to PATH "${OEROOT}/scripts" and "$BITBAKEDIR/bin"
 1.3 Create dir for builds (default 'build' or see 2nd params)
 1.4 Create dir 'conf'. Copy to here template conf from 'meta-yocto/conf/bblayer.conf.sample"
