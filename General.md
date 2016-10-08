@@ -81,3 +81,10 @@ poky                         - root of git repository
 * **usbhost** - This includes USB host support (allows the connection of an external keyboard, mouse, storage,    network, and so on)
 * **wayland** - This includes the Wayland display server protocol and the library that supports it.
 * **wifi** - This includes Wi-Fi support (integrated only)
+
+### Variables scope
+* Variables defined in configuration files are **global** to every recipe. The parsing order of the main configuration files is shown as follows
+** build/conf/local.conf
+** <layer>/conf/machines/<machine>.conf
+** <layer>/conf/distro/<distro>.conf
+* Variables defined within recipe files are **local** to the specific recipe only during the execution of its tasks
