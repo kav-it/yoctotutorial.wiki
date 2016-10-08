@@ -84,7 +84,7 @@ poky                         - root of git repository
 
 ### Variables scope
 * Variables defined in configuration files are **global** to every recipe. The parsing order of the main configuration files is shown as follows
-** build/conf/local.conf
-** <layer>/conf/machines/<machine>.conf
-** <layer>/conf/distro/<distro>.conf
++ build/conf/local.conf
++ <layer>/conf/machines/<machine>.conf
++ <layer>/conf/distro/<distro>.conf
 * Variables defined within recipe files are **local** to the specific recipe only during the execution of its tasks
