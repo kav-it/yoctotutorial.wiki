@@ -43,3 +43,20 @@ poky                         - root of git repository
 * **core-image-sato** - An image with Sato support, a mobile environment and visual style that works well with mobile devices. The image supports X11 with a Sato theme and Pimlico applications and also contains terminal, editor, and file manager.
 * **core-image-sato-dev** - A core-image-sato image suitable for development that also includes a native toolchain and libraries needed to build applications on the device itself. The image also includes testing and profiling tools as well as debug symbols. This image was formerly core-image-sdk.
 * **core-image-sato-sdk** - A core-image-sato image that includes everything in meta-toolchain. The image also includes development headers and libraries to form a complete standalone SDK. See the External Development Using the Poky SDK section for more information.
+
+### Machine variables
+* **acpi** - This indicates that the hardware has ACPI (x86/x86_64 only)
+* **alsa** - This indicates that the hardware has ALSA audio drivers
+* **apm** - This    indicates   that    the hardware    uses    APM (or APM emulation)
+* **bluetooth** - This    indicates   that    the hardware    has integrated  Bluetooth
+* **ext2** -This    indicates   that    the hardware    has HDD or  microdrive
+* **irda** - This    indicates   that    the hardware    has an  IrDA    support
+* **keyboard** - This    indicates   that    the hardware    has a   keyboard
+* **pci** - This    indicates   that    the hardware    has a   PCI bus
+* **pcmcia** - This    indicates   that    the hardware    has PCMCIA  or  CompactFlash    sockets
+* **screen** - This    indicates   that    the hardware    has a   screen
+* **serial** - This    indicates   that    the hardware    has serial  support (usually    RS232)
+* **touchscreen** - This indicates   that    the hardware    has a   touchscreen
+* **usbgadget** - This indicates   that    the hardware    is  compatible  with    USB gadget  devices
+* **usbhost** - This indicates   that    the hardware    is  compatible  with    the USB host
+* **wifi** - This indicates   that    the hardware    has integrated  Wi-Fi
