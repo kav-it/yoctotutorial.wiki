@@ -60,3 +60,25 @@ poky                         - root of git repository
 * **usbgadget** - This indicates   that    the hardware    is  compatible  with    USB gadget  devices
 * **usbhost** - This indicates   that    the hardware    is  compatible  with    the USB host
 * **wifi** - This indicates   that    the hardware    has integrated  Wi-Fi
+
+### Distro variables
+* **alsa** -  This    includes    ALSA    support (OSS    compatibility   kernel  modules installed,  if available).
+* **bluetooth** - This    includes    Bluetooth   support (integrated BT  only).
+* **cramfs** -    This    includes    CramFS  support.
+* **ext2** -  This    includes    tools   to  support devices with    internal    HDD/microdrives to  store
+* **files**   (instead    of  flash-only  devices).
+* **ipsec** - This    includes    IPSec   support.
+* **ipv6** -  This    includes    IPv6    support.
+* **irda** -  This    includes    IrDA    support.
+* **keyboard** -  This    includes    keyboard    support (for    example,    keymaps will    be  loadedduring    boot).
+* **nfs** -   This    includes    NFS client  support (to mount   NFS exports on  devices).
+* **opengl** -    This    includes    the Open    Graphics    Library,    a   cross-language, multiplatform application programming interface   used    for rendering   two-    and three-dimensional graphics.
+* **pci** -   This    includes    PCI bus support.
+* **pcmcia** -    This    includes    the  PCMCIA / CompactFlash  support.
+* **ppp** -   This    includes    PPP dialup  support.
+* **smbfs** - This    includes    SMB networks    client  support (to mount   Samba/Microsoft Windows shares  on  devices).
+* **systemd** -   This    includes    support for the init    manager,    a   full    replacement of  init    with parallel    starting    of  services,   reduced shell   overhead,   and other   features.   This    initmanager is  used    by  many    distributions. 
+* **usbgadget** - This    includes    USB gadget  device  support (for    USB networking/serial/storage).
+* **usbhost** -   This    includes    USB host    support (allows the connection  of  an  external keyboard,   mouse,  storage,    network,    and so  on
+* **wayland** - This    includes    the Wayland display server  protocol    and the library that supports    it.
+* **wifi** - This    includes    Wi-Fi   support (integrated only)
